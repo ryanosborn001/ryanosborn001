@@ -1,6 +1,10 @@
 # Hi, I'm Ryan Osborn
 
-I work on data analysis, forecasting and machine learning, mainly in **R**, **SQL** and **Python**. Each project below has a short README with results, a rendered report you can read without installing anything, and the code to reproduce it.
+I'm a Business Analytics student at Monash University in Melbourne (graduating July 2027) and a Microsoft-certified Power BI Data Analyst (PL-300). I build data models, dashboards and forecasts in SQL, dbt, Python and R. Outside uni and work I'm a big sports analytics fan.
+
+Each project below has a short README with the results, a report you can read without installing anything, and the code to reproduce it.
+
+[LinkedIn](https://www.linkedin.com/in/rosborn001/) · Melbourne, VIC
 
 ## Projects
 
