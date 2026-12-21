@@ -2,7 +2,7 @@
 
 I'm a Business Analytics student at Monash University in Melbourne (graduating July 2027). I build data models, dashboards and forecasts in SQL, dbt, Python and R. Outside uni and work I have a great interest in sports analytics, music and literature.
 
-Each project below has a short README with the results, a report you can read without installing anything, and the code to reproduce it.
+Each project below has a short README with the results and a report you can read without having to install anything. There is also the code to reproduce and it is all open access.
 
 [LinkedIn](https://www.linkedin.com/in/rosborn001/) · Melbourne, VIC
 
