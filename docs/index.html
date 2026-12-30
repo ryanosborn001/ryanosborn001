@@ -1,0 +1,8 @@
+<!doctype html><html lang="en-GB" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>NPV playoffs</title><link rel="icon" href="favicon.svg">
+<script>try{const t=localStorage.getItem("npvpo-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..700&display=swap"><link rel="stylesheet" href="app.css"></head><body>
+<canvas id="cv" aria-hidden="true"></canvas>
+<header class="top"><a class="brand" href="#/">np<i>v</i><span>playoffs</span></a><nav class="nav" aria-label="Sections"></nav><div class="tools"><button class="ic" id="find" aria-label="Find a player" title="Find a player (/)"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.7 12.7 17 17"/></svg></button><button class="ic mode" id="mode" aria-label="Light or dark"></button></div></header>
+<main id="app" tabindex="-1"></main>
+<div id="pal" hidden><div class="pbox" role="dialog" aria-label="Find a player"><input type="search" id="pin" placeholder="Find a player" autocomplete="off" aria-label="Find a player"><div id="plist"></div></div></div>
+<script src="d/po.js"></script><script src="globe.js"></script><script src="app.js"></script></body></html>

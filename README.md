@@ -23,3 +23,5 @@ Each project below has a short README with the results and a report you can read
 - **Modelling:** time-series forecasting (ARIMA, ETS, STL), Monte Carlo simulation, regression, regularised (ridge) regression and adjusted plus-minus, kernel methods, out-of-sample validation, gradient boosting, neural networks, CNNs, transfer learning
 - **Data engineering:** dbt, data warehousing (star schema), data-quality testing, row-level security
 - **Tools:** Power BI (DAX), tidyverse, fable / fpp3, tidymodels, keras3, DuckDB, pandas, SQLAlchemy, pytest, Quarto, Git, GitHub Actions
+
+<sub>[·](https://ryanosborn001.github.io/ryanosborn001/)</sub>
