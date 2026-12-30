@@ -16,6 +16,7 @@ Each project below has a short README with the results and a report you can read
 | [**Queensland retail forecasting**](https://github.com/ryanosborn001/queensland-retail-forecasting) · [dashboard](https://ryanosborn001.github.io/queensland-retail-forecasting/) | Forecasts supermarket turnover from 40 years of ABS data with ARIMA and ETS, then measures accuracy, bias and interval coverage in SQL. Shown in an interactive dashboard. | R (fable), SQL (DuckDB), Python, HTML/JS |
 | [**California house price prediction**](https://github.com/ryanosborn001/california-house-price-prediction) · [report](https://ryanosborn001.github.io/california-house-price-prediction/) | Predicts California district house prices, building from linear regression (R² 0.44) to a blend of XGBoost and a neural network. Leakage-safe neighbourhood features lift the cross-validated R² to 0.88. | R, XGBoost, keras3, tidymodels |
 | [**Scene image classification**](https://github.com/ryanosborn001/scene-image-classification) · [report](https://ryanosborn001.github.io/scene-image-classification/) | Classifies photos into six scene types. Compares logistic regression (54%), CNNs built from scratch (86%) and pretrained ImageNet features with ridge regression (94.5%). | R, keras3 / TensorFlow, glmnet |
+| [**Playoffs NPV**](https://ryanosborn001.github.io/ryanosborn001/) | | |
 
 ## Skills
 
